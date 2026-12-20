@@ -1,0 +1,25 @@
+# Python virtual env
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# env (API keys yahin hain)
+.env
+.env.*
+
+# test / coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+**/node_modules/

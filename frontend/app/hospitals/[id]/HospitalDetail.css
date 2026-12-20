@@ -1,0 +1,530 @@
+/* ============================================================
+   Hospital detail page (prefix: hd-)
+   Header, background, clay variables discover.css se aate hain
+   ============================================================ */
+
+.hd-main {
+  padding-bottom: 80px;
+}
+
+.hd-back {
+  display: inline-block;
+  margin: 22px 0 16px;
+  color: var(--blue-deep);
+  font-weight: 800;
+}
+
+.hd-back:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Hero ---------- */
+
+.hd-hero {
+  display: grid;
+  grid-template-columns: minmax(280px, 42%) 1fr;
+  gap: 24px;
+  padding: 22px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #f8fcff, #e3f1ff);
+  border: 1px solid #fff;
+  box-shadow: var(--clay-shadow);
+}
+
+.hd-hero-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 3px solid #fff;
+  box-shadow: 6px 6px 12px rgba(72, 120, 185, 0.25), -4px -4px 10px rgba(255, 255, 255, 0.9);
+}
+
+.hd-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.hd-hero h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+.hd-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.hd-desc {
+  margin: 0 0 18px;
+  color: #365d8c;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.hd-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ---------- Key facts ---------- */
+
+.hd-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.hd-facts .detail-stat {
+  padding: 16px;
+  border-radius: 22px;
+  box-shadow: var(--clay-shadow);
+}
+
+.hd-facts .detail-stat strong {
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+/* ---------- Cards ---------- */
+
+.hd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.hd-card {
+  padding: 22px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #f8fcff, #e3f1ff);
+  border: 1px solid #fff;
+  box-shadow: var(--clay-shadow);
+}
+
+.hd-card h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: var(--navy);
+}
+
+.hd-card .hd-subtitle {
+  margin-top: 22px;
+}
+
+.hd-full {
+  margin-bottom: 18px;
+}
+
+/* ---------- Chips ---------- */
+
+.hd-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hd-chip {
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: #dbeaff;
+  color: #194a86;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: var(--shadow-small);
+}
+
+.hd-chip-muted {
+  background: transparent;
+  color: #1269c9;
+  box-shadow: none;
+}
+
+/* ---------- Cost bars ---------- */
+
+.hd-bars {
+  display: grid;
+  gap: 14px;
+}
+
+.hd-bar-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.hd-bar-track {
+  height: 12px;
+  border-radius: 99px;
+  background: #d4e6fb;
+  box-shadow: inset 2px 2px 4px rgba(74, 110, 153, 0.2);
+  overflow: hidden;
+}
+
+.hd-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #63b6ff, #1377ef);
+}
+
+.hd-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #c9dff7;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.hd-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* ---------- Doctors ---------- */
+
+.hd-doctors {
+  display: grid;
+  gap: 10px;
+}
+
+.hd-doctor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #e9f4ff;
+  box-shadow: var(--shadow-small);
+}
+
+.hd-doctor strong {
+  display: block;
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 800;
+}
+
+.hd-doctor small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hd-doctor-note {
+  color: #1269c9;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ---------- Emergency ---------- */
+
+.hd-emergency {
+  border-left: 6px solid var(--red);
+}
+
+.hd-emergency p {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.hd-emergency-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hd-danger {
+  padding: 10px 18px;
+  border-radius: 16px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  box-shadow: 0 6px 0 #c53a3a, 0 12px 20px rgba(255, 85, 85, 0.3);
+}
+
+.hd-danger-soft {
+  background: #ff7a7a;
+  box-shadow: 0 6px 0 #d25858, 0 12px 20px rgba(255, 85, 85, 0.25);
+}
+
+.hd-footnote {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+  .hd-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hd-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hd-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .hd-hero h1 {
+    font-size: 24px;
+  }
+
+  .hd-hero-img {
+    height: 220px;
+  }
+
+  .hd-facts {
+    gap: 10px;
+  }
+
+  .hd-card {
+    padding: 18px;
+  }
+}
+/* ============================================================
+   Animations, round toggle, claymorphism polish
+   ============================================================ */
+
+/* ---------- Cost bars: load animation + shimmer ---------- */
+
+.hd-bar-track {
+  height: 14px;
+  border-radius: 99px;
+  background: #d4e6fb;
+  box-shadow:
+    inset 3px 3px 6px rgba(74, 110, 153, 0.22),
+    inset -2px -2px 4px rgba(255, 255, 255, 0.8);
+  overflow: hidden;
+  position: relative;
+}
+
+.hd-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #7cc8ff, #1377ef);
+  box-shadow:
+    0 3px 6px rgba(34, 110, 214, 0.35),
+    inset 2px 2px 3px rgba(255, 255, 255, 0.5);
+  position: relative;
+  overflow: hidden;
+  transform-origin: left center;
+  animation: hdGrow 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Bar ke andar chamakta hua shine */
+.hd-bar-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: translateX(-100%);
+  animation: hdShine 2.4s ease-in-out infinite;
+  animation-delay: calc(var(--delay, 0s) + 1.2s);
+}
+
+@keyframes hdGrow {
+  from {
+    width: 0%;
+  }
+}
+
+@keyframes hdShine {
+  0% {
+    transform: translateX(-100%);
+  }
+  60%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+/* Cost bar labels fade in */
+.hd-bar-head {
+  animation: hdFadeUp 0.6s ease-out both;
+}
+
+@keyframes hdFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Hero aur cards: entrance ---------- */
+
+.hd-hero,
+.hd-card,
+.hd-facts .detail-stat {
+  animation: hdRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hd-facts .detail-stat:nth-child(2) { animation-delay: 0.08s; }
+.hd-facts .detail-stat:nth-child(3) { animation-delay: 0.16s; }
+.hd-facts .detail-stat:nth-child(4) { animation-delay: 0.24s; }
+
+@keyframes hdRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------- Clay card hover lift ---------- */
+
+.hd-card,
+.hd-hero {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+}
+
+.hd-card:hover,
+.hd-hero:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    16px 16px 30px rgba(72, 120, 185, 0.3),
+    -12px -12px 26px rgba(255, 255, 255, 0.95),
+    inset 6px 6px 12px rgba(255, 255, 255, 0.7),
+    inset -6px -8px 14px rgba(70, 120, 190, 0.14);
+}
+
+/* Clay chips aur doctor rows: thoda puffy */
+.hd-chip,
+.hd-doctor {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.hd-chip:hover,
+.hd-doctor:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* ---------- Round toggle (discover page ke toggle jaisa, bina scale) ---------- */
+
+/* Discover ka toggle ye class use karta hai; yahan sirf detail page ke liye round shape */
+.hd-toggle-round {
+  width: 58px;
+  height: 32px;
+  border-radius: 999px;
+  background: linear-gradient(145deg, #cfe3fb, #b5cde9);
+  box-shadow:
+    inset 4px 4px 8px rgba(74, 110, 153, 0.25),
+    inset -3px -3px 6px rgba(255, 255, 255, 0.8),
+    4px 4px 10px rgba(72, 120, 185, 0.22);
+  position: relative;
+  transition: background 0.35s ease;
+}
+
+.hd-toggle-round::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #e6f1ff);
+  box-shadow:
+    3px 4px 8px rgba(40, 90, 160, 0.35),
+    -2px -2px 5px rgba(255, 255, 255, 0.95);
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    width 0.2s ease;
+}
+
+.hd-toggle-round.on {
+  background: linear-gradient(145deg, #63b6ff, #1377ef);
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 50, 140, 0.3),
+    0 4px 12px rgba(28, 103, 201, 0.35);
+}
+
+.hd-toggle-round.on::after {
+  transform: translateX(26px);
+}
+
+/* Press par squash: track chapta, knob stretch */
+.hd-toggle-round:active {
+  transform: scale(1.08, 0.9);
+}
+
+.hd-toggle-round:active::after {
+  width: 30px;
+}
+
+.hd-toggle-round.on:active::after {
+  transform: translateX(20px);
+}
+
+/* ---------- Claymorphism: buttons aur badges ---------- */
+
+.hd-actions .button-3d,
+.hd-danger {
+  border-radius: 22px;
+  box-shadow:
+    0 6px 0 #0756bd,
+    0 12px 22px rgba(28, 103, 201, 0.3),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.5),
+    inset -4px -6px 10px rgba(0, 50, 140, 0.25);
+}
+
+.hd-danger {
+  box-shadow:
+    0 6px 0 #c53a3a,
+    0 12px 22px rgba(255, 85, 85, 0.3),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.4),
+    inset -4px -6px 10px rgba(150, 20, 20, 0.25);
+}
+
+.hd-actions .button-3d:active,
+.hd-danger:active {
+  transform: translateY(4px) scale(0.97, 0.94);
+}
+
+/* ---------- Reduced motion: accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .hd-bar-fill,
+  .hd-bar-fill::after,
+  .hd-bar-head,
+  .hd-hero,
+  .hd-card,
+  .hd-facts .detail-stat {
+    animation: none !important;
+  }
+}

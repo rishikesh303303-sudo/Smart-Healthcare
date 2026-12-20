@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+frontend/.env.local
+backend/.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+backend/.venv/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Next.js
+frontend/.next/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

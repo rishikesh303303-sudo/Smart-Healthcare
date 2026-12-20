@@ -1,0 +1,271 @@
+/* ============================================================
+   Compare page styles (prefix: cmp-)
+   Header, hero, background, buttons aur clay variables
+   discover.css se aate hain (page.tsx mein import hai)
+   ============================================================ */
+
+.cmp-wrap {
+  padding-bottom: 70px;
+}
+
+/* ---------- Summary cards ---------- */
+
+.cmp-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.cmp-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 20px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #f8fcff, #e3f1ff);
+  border: 1px solid #fff;
+  box-shadow: var(--clay-shadow);
+}
+
+.cmp-summary-card small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cmp-summary-card strong {
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.cmp-summary-card span {
+  color: #365d8c;
+  font-size: 13px;
+}
+
+/* ---------- Comparison table ---------- */
+
+.cmp-table-wrap {
+  overflow-x: auto;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #f8fcff, #e3f1ff);
+  border: 1px solid #fff;
+  box-shadow: var(--clay-shadow);
+}
+
+.cmp-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 620px;
+}
+
+.cmp-table th,
+.cmp-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #d3e6fb;
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.cmp-table tbody tr:last-child th,
+.cmp-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cmp-label-col {
+  width: 190px;
+  min-width: 170px;
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #eef7ff;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cmp-table thead .cmp-label-col {
+  color: var(--navy);
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 800;
+}
+
+.cmp-hospital-col {
+  min-width: 230px;
+}
+
+.cmp-thumb {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 22px;
+  border: 3px solid #fff;
+  box-shadow: 6px 6px 12px rgba(72, 120, 185, 0.25), -4px -4px 10px rgba(255, 255, 255, 0.9);
+}
+
+.cmp-hospital-name {
+  margin: 12px 0 4px;
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--navy);
+}
+
+.cmp-hospital-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cmp-remove-btn {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border-radius: 16px;
+  background: #e5f2ff;
+  border: 1px solid #bad8f7;
+  color: var(--blue-deep);
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 4px 4px 8px rgba(72, 120, 185, 0.22), -3px -3px 7px rgba(255, 255, 255, 0.9);
+  transition: transform 0.18s;
+}
+
+.cmp-remove-btn:hover {
+  transform: translateY(-2px);
+}
+
+.cmp-table td strong {
+  display: block;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.cmp-note-text {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cmp-cell-best {
+  background: rgba(201, 247, 231, 0.6);
+}
+
+.cmp-cell-best strong {
+  color: #087b52;
+}
+
+.cmp-best-tag {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 3px 10px;
+  border-radius: 10px;
+  background: var(--green);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  box-shadow: 2px 3px 6px rgba(20, 166, 107, 0.3);
+}
+
+.cmp-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: #e5f2ff;
+  color: #365d8c;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: var(--shadow-small);
+}
+
+.cmp-badge-green {
+  background: var(--green-bg);
+  color: #087b52;
+}
+
+.cmp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cmp-chip {
+  padding: 4px 9px;
+  border-radius: 10px;
+  background: #dbeaff;
+  color: #194a86;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: var(--shadow-small);
+}
+
+.cmp-chip-muted {
+  background: transparent;
+  color: #1269c9;
+  box-shadow: none;
+}
+
+/* ---------- Empty state ---------- */
+
+.cmp-empty {
+  text-align: center;
+  padding: 44px 24px;
+  border-radius: 30px;
+}
+
+.cmp-empty h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--navy);
+}
+
+.cmp-empty p {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+/* ---------- Footnote ---------- */
+
+.cmp-footnote {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 680px) {
+  .cmp-table {
+    min-width: 560px;
+  }
+
+  .cmp-table th,
+  .cmp-table td {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+
+  .cmp-label-col {
+    width: 140px;
+    min-width: 130px;
+  }
+
+  .cmp-hospital-col {
+    min-width: 200px;
+  }
+
+  .cmp-thumb {
+    height: 100px;
+  }
+}
