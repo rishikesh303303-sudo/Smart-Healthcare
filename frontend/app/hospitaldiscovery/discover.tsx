@@ -105,7 +105,7 @@ function Header({
       </a>
 
       <nav className="main-nav" aria-label="Main navigation">
-        <a className="nav-link" href="#topbar">
+        <a className="nav-link" href="/">
           <span className="nav-icon">⌂</span>
           {labels.home}
         </a>
