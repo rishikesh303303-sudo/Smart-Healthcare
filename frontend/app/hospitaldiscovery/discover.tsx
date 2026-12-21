@@ -76,7 +76,7 @@ async function loadSpecialties(): Promise<string[]> {
       }
     }
   } catch {
-    // Backend nahi chal raha ho to local list use hogi.
+    
   }
   return specialties;
 }
@@ -237,10 +237,6 @@ function HospitalCard({
   );
 }
 
-/* ---------------- Map (Leaflet) ---------------- */
-
-
-
 
 /* ---------------- Main page ---------------- */
 const MapPanel = dynamic(() => import('./MapPanel'), { ssr: false });
@@ -270,7 +266,7 @@ export default function DiscoverPage() {
 
   const labels = copy[language];
 
-  // Specialty list backend se (fallback local list)
+  // Specialty list 
   useEffect(() => {
     loadSpecialties().then(setSpecialtyOptions);
   }, []);
@@ -281,7 +277,7 @@ export default function DiscoverPage() {
     return () => window.clearTimeout(timer);
   }, []);
 
-  // Filter change par loading + page reset
+  
   useEffect(() => {
     setPage(1);
     setLoading(true);

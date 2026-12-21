@@ -137,7 +137,6 @@ const uid = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice
 
 /* ---------------- Caret position measure (hidden mirror) ---------------- */
 
-// Textarea mein caret ki exact position: same text ka hidden copy banakar marker ki position padhte hain
 function measureCaret(el: HTMLTextAreaElement): { x: number; y: number } {
   const style = window.getComputedStyle(el);
   const mirror = document.createElement('div');
@@ -173,7 +172,7 @@ function measureCaret(el: HTMLTextAreaElement): { x: number; y: number } {
 
 /* ---------------- Pen cursor ---------------- */
 
-// Nib (SVG ka bottom-left) text ki baseline par aaye, isliye offsets
+
 const NIB_X = 4;
 const NIB_Y = 30;
 const BASELINE_OFFSET = 16;
@@ -222,7 +221,6 @@ function PenCursor({
         <path d="M3 21l1.3-1.3 1.7 1.7L3.9 22z" fill="#082b69" />
       </svg>
 
-      {/* Ink dot: har keystroke par key badalne se animation dobara chalti hai */}
       {visible && writing && (
         <span
           key={tick}
@@ -419,13 +417,13 @@ export default function AssistantPage() {
   const active = sessions.find((session) => session.id === activeId) ?? null;
   const messages = active?.messages ?? [];
 
-  // Browser mein sessions load/save (sirf text, koi profile data nahi)
+  
   useEffect(() => {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) setSessions(JSON.parse(raw) as Session[]);
     } catch {
-      // Kharab data ho to khali se shuru karo
+      
     }
     setLoaded(true);
   }, []);
@@ -434,12 +432,12 @@ export default function AssistantPage() {
     if (loaded) localStorage.setItem(STORAGE_KEY, JSON.stringify(sessions));
   }, [sessions, loaded]);
 
-  // Naya message ya typing aaye to neeche scroll
+  
   useEffect(() => {
     threadEndRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
   }, [messages.length, typing]);
 
-  // Unmount par timer saaf karo
+
   useEffect(() => {
     return () => {
       if (writeTimer.current) window.clearTimeout(writeTimer.current);
@@ -457,7 +455,7 @@ export default function AssistantPage() {
     const replyLang = language;
     const sessionId = activeId ?? uid();
 
-    // Sirf pichle kuch messages ka text. Profile data nahi bhejte.
+    
     const history = messages
       .slice(-HISTORY_LIMIT)
       .map((m) => ({ role: m.role, content: m.text }));
@@ -543,7 +541,7 @@ export default function AssistantPage() {
     try {
       await navigator.clipboard.writeText(msg.text);
     } catch {
-      // Clipboard band ho to chup raho
+      
     }
     setCopiedId(msg.id);
     window.setTimeout(() => setCopiedId(null), 1500);

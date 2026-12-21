@@ -28,7 +28,6 @@ export default function MapPanel({
   const mapInstance = useRef<L.Map | null>(null);
   const markers = useRef<L.Marker[]>([]);
 
-  // Map ek baar banega
   useEffect(() => {
     if (!mapRef.current || mapInstance.current) return;
 
@@ -46,12 +45,10 @@ export default function MapPanel({
     };
   }, []);
 
-  // List se map par wapas aane par size theek karo
   useEffect(() => {
     mapInstance.current?.invalidateSize();
   }, [viewMode]);
 
-  // Hospital pins update karo
   useEffect(() => {
     const map = mapInstance.current;
     if (!map) return;
@@ -80,7 +77,7 @@ export default function MapPanel({
     });
   }, [hospitals, activeId, onSelect]);
 
-  // Filter badle to saare visible pins screen par fit karo
+  
   useEffect(() => {
     const map = mapInstance.current;
     if (!map || hospitals.length === 0) return;

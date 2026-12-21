@@ -1,6 +1,6 @@
 /* ============================================================
    AI assistant page (prefix: ai-)
-   Font, header, background, clay variables discover.css se aate hain
+   Font, header, background, clay variables comes from discover.css
    ============================================================ */
 
 .ai-page {
@@ -644,11 +644,7 @@
     animation: none !important;
   }
 }
-/* ---------- Composer wrapper aur pen cursor ---------- */
 
-/* ---------- Pen writing effect ---------- */
-
-/* Line height fix karo, taaki caret ki position textarea ke saath match ho */
 .ai-composer textarea.pen-caret {
   line-height: 22px;
   caret-color: transparent;
@@ -670,12 +666,12 @@
   opacity: 1;
 }
 
-/* Likhte waqt nib chhoti scribble motion karti hai */
+
 .pen-cursor.writing {
   animation: penScribble 0.42s ease-in-out infinite;
 }
 
-/* Ruka ho to halka pulse */
+
 .pen-cursor.idle {
   animation: penPulse 1.1s ease-in-out infinite;
 }
@@ -708,7 +704,7 @@
   }
 }
 
-/* Har keystroke par chhota ink dot */
+
 .pen-ink {
   position: absolute;
   width: 6px;
@@ -730,7 +726,7 @@
     opacity: 0;
   }
 }
-/* ---------- Composer: bada textarea, poori width ---------- */
+
 
 .ai-composer {
   display: flex;

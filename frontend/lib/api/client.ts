@@ -1,4 +1,4 @@
-const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL ?? 'http://localhost:8000/api/v1';
+export const BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL ?? 'http://127.0.0.1:8001/api/v1';
 
 export class ApiError extends Error {
   status: number;
@@ -9,54 +9,43 @@ export class ApiError extends Error {
   }
 }
 
-export async function apiPost<TResponse, TBody>(
-  path: string,
-  body: TBody,
-  timeoutMs = 20000,
-): Promise<TResponse> {
-  const url = `${BASE_URL}${path}`;
-  console.log('[api] POST', url, body);
+type Options = {
+  headers?: Record<string, string>;
+  timeoutMs?: number;
+};
 
+async function request<T>(
+  method: 'GET' | 'POST' | 'PUT',
+  path: string,
+  body?: unknown,
+  opts: Options = {},
+): Promise<T> {
   const controller = new AbortController();
-  const timer = window.setTimeout(() => {
-    console.warn('[api] timeout, aborting', url);
-    controller.abort();
-  }, timeoutMs);
+  const timer = window.setTimeout(() => controller.abort(), opts.timeoutMs ?? 20000);
 
   try {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
+    const res = await fetch(`${BASE_URL}${path}`, {
+      method,
+      headers: {
+        ...(body !== undefined ? { 'Content-Type': 'application/json' } : {}),
+        ...opts.headers,
+      },
+      body: body !== undefined ? JSON.stringify(body) : undefined,
       signal: controller.signal,
     });
 
-    console.log('[api] status', res.status, url);
-
-    if (!res.ok) {
-      const text = await res.text();
-      console.error('[api] error body', text);
-      throw new ApiError(res.status, `Request failed: ${res.status}`);
-    }
-
-    const json = (await res.json()) as TResponse;
-    console.log('[api] response', json);
-    return json;
-  } catch (err) {
-    console.error('[api] fetch failed', err);
-    throw err;
+    if (!res.ok) throw new ApiError(res.status, `Request failed: ${res.status}`);
+    return (await res.json()) as T;
   } finally {
     window.clearTimeout(timer);
   }
 }
 
-export async function apiGet<TResponse>(path: string): Promise<TResponse> {
-  const url = `${BASE_URL}${path}`;
-  console.log('[api] GET', url);
+export const apiGet = <T>(path: string, opts?: Options) =>
+  request<T>('GET', path, undefined, opts);
 
-  const res = await fetch(url);
-  console.log('[api] status', res.status, url);
+export const apiPost = <T, B>(path: string, body: B, opts?: Options) =>
+  request<T>('POST', path, body, opts);
 
-  if (!res.ok) throw new ApiError(res.status, `Request failed: ${res.status}`);
-  return (await res.json()) as TResponse;
-}
+export const apiPut = <T, B>(path: string, body: B, opts?: Options) =>
+  request<T>('PUT', path, body, opts);

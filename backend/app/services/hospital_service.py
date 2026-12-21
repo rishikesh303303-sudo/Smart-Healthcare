@@ -29,6 +29,19 @@ DESCRIPTION = (
     "Cost, specialties, services and PM-JAY status are synthetic demo values."
 )
 
+# Assistant ke liye: symptom keywords se specialty ka andaza
+TOPIC_HINTS = {
+    "Cardiology": ["heart", "cardiac", "palpit", "दिल", "धड़कन"],
+    "Neurology": ["headache", "head", "brain", "numb", "dizz", "सिर", "चक्कर"],
+    "Orthopedics": ["back", "joint", "bone", "knee", "fracture", "कमर", "हड्डी", "घुटन"],
+    "Pediatrics": ["child", "baby", "kid", "बच्चा", "बच्चे"],
+    "Gynecology": ["pregnan", "period", "गर्भ"],
+    "Nephrology": ["kidney", "urine", "किडनी", "पेशाब"],
+    "Oncology": ["cancer", "tumor", "कैंसर"],
+    "Dermatology": ["skin", "rash", "itch", "त्वचा", "खुजली"],
+    "General Medicine": ["fever", "cough", "cold", "stomach", "बुखार", "खांसी", "पेट"],
+}
+
 
 def rand(seed: float, salt: float) -> float:
     # Frontend ke rand() jaisa hi: same seed par same value
@@ -145,9 +158,37 @@ def query(
 
 
 def hospital_lines() -> str:
-    # Assistant ke system prompt ke liye (same data)
     return "\n".join(
         f"{h['id']} | {h['name']} | {h['type']} | {h['distance']} km | "
         f"PM-JAY {'yes' if h['pm_jay'] else 'no'} | {', '.join(h['specialties'])}"
         for h in all_hospitals()
     )
+
+
+def compact_context(query: str, limit: int = 12) -> str:
+    """Assistant ke liye chhota hospital context. Poori list nahi bhejte (token limit)."""
+    q = query.lower()
+    everything = all_hospitals()
+
+    wanted = [
+        spec
+        for spec, hints in TOPIC_HINTS.items()
+        if spec.lower() in q or any(h in q for h in hints)
+    ]
+
+    pool = everything
+    if wanted:
+        matched = [h for h in everything if any(s in h["specialties"] for s in wanted)]
+        pool = matched or everything
+
+    nearest = sorted(pool, key=lambda h: h["distance"])[:limit]
+    header = (
+        f"Dataset mein total {len(everything)} hospitals hain. "
+        f"Neeche {len(nearest)} nearest relevant hain. Poori list ke liye Discover page."
+    )
+    lines = [
+        f"{h['id']}|{h['name']}|{h['type']}|{h['distance']}km|"
+        f"PMJAY {'yes' if h['pm_jay'] else 'no'}|{','.join(h['specialties'])}"
+        for h in nearest
+    ]
+    return header + "\n" + "\n".join(lines)

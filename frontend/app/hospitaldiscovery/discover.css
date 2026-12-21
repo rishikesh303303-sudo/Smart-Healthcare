@@ -1,6 +1,6 @@
 /* ============================================================
    Smart Healthcare Navigator - Discover page styles
-   Fonts: layout.tsx mein next/font se aate hain
+   Fonts: in layout.tsx comes from next/font 
    ============================================================ */
 
 /* ---------- Variables & base ---------- */
@@ -1994,7 +1994,6 @@ p {
     font-size: 11px;
   }
 
-  /* Phone par sirf pehle aur aakhri page buttons dikhao */
   .pagination button:nth-child(4),
   .pagination button:nth-child(6) {
     display: none;
@@ -2072,7 +2071,6 @@ p {
     font-size: 14px;
   }
 
-  /* Map: phone par bhi dikhega; list/map switch TSX inline style se hota hai */
   .map-frame {
     min-height: calc(100vh - 210px);
     border-radius: 15px;

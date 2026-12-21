@@ -20,9 +20,7 @@ export type Hospital = {
   description: string;
 };
 
-/* ---------------- Demo location aur helpers ---------------- */
 
-// Discover page ka center (Bhopal). Distance isi se calculate hota hai.
 export const USER_LOCATION: [number, number] = [23.2599, 77.4126];
 
 export function distanceKm(from: [number, number], to: [number, number]): number {
@@ -57,18 +55,16 @@ export const specialties = [
 
 export const services = ['ICU', 'Dialysis', 'Maternity', 'Surgery', 'Diagnostics', 'Pharmacy'];
 
-/* ---------------- Synthetic values (OSM mein ye info nahi hoti) ---------------- */
 
 const SPECIALTY_POOL = specialties;
 const SERVICE_POOL = services;
 
-// Same seed par hamesha same synthetic value aaye, taaki reload par data na badle
+
 const rand = (seed: number, salt: number): number => {
   const x = Math.sin(seed * 12.9898 + salt * 78.233) * 43758.5453;
   return x - Math.floor(x);
 };
 
-/* ---------------- OSM data se hospitals ---------------- */
 
 type OsmHospital = {
   osmId: number;

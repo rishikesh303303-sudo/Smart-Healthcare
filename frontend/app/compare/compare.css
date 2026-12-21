@@ -1,7 +1,7 @@
 /* ============================================================
    Compare page styles (prefix: cmp-)
    Header, hero, background, buttons aur clay variables
-   discover.css se aate hain (page.tsx mein import hai)
+   comes from discover.css
    ============================================================ */
 
 .cmp-wrap {

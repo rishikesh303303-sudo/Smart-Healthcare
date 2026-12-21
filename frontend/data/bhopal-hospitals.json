@@ -1,0 +1,2707 @@
+{
+  "source": "OpenStreetMap contributors (ODbL), via Overpass API",
+  "fetchedAt": "2026-12-20T19:33:39.960Z",
+  "count": 300,
+  "hospitals": [
+    {
+      "osmId": 7288631410,
+      "name": "25Th Battalion Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.22181,
+      "lng": 77.380268
+    },
+    {
+      "osmId": 13942813419,
+      "name": "A. J. Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263348,
+      "lng": 77.414442
+    },
+    {
+      "osmId": 7288631406,
+      "name": "A.K. Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.224112,
+      "lng": 77.399811
+    },
+    {
+      "osmId": 7288793809,
+      "name": "Aadhar Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.302993,
+      "lng": 77.408562
+    },
+    {
+      "osmId": 7288631374,
+      "name": "aashirwad multispeciality hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.222251,
+      "lng": 77.484838
+    },
+    {
+      "osmId": 6128500472,
+      "name": "Aastha Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.232418,
+      "lng": 77.394488
+    },
+    {
+      "osmId": 13929321790,
+      "name": "ABM Clinic",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.278616,
+      "lng": 77.452535
+    },
+    {
+      "osmId": 7288631417,
+      "name": "ABM Muntispeciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263371,
+      "lng": 77.393885
+    },
+    {
+      "osmId": 7013804661,
+      "name": "Adarsh Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.267804,
+      "lng": 77.395051
+    },
+    {
+      "osmId": 7288631409,
+      "name": "Aggrawal's Bombay Children Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.245765,
+      "lng": 77.400282
+    },
+    {
+      "osmId": 7015296487,
+      "name": "Agrawal Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.215675,
+      "lng": 77.439378
+    },
+    {
+      "osmId": 7013923398,
+      "name": "Ajwani Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.269689,
+      "lng": 77.401314
+    },
+    {
+      "osmId": 7016150780,
+      "name": "Ajwani Eye Tech Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.213775,
+      "lng": 77.427474
+    },
+    {
+      "osmId": 7015810930,
+      "name": "Akshaya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.217491,
+      "lng": 77.423656
+    },
+    {
+      "osmId": 7016451755,
+      "name": "Al - Rasheed Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261762,
+      "lng": 77.397784
+    },
+    {
+      "osmId": 7288631338,
+      "name": "All Care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253359,
+      "lng": 77.4264
+    },
+    {
+      "osmId": 7106710075,
+      "name": "All India Institute of Medical Sciences (AIIMS), Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.209343,
+      "lng": 77.458455
+    },
+    {
+      "osmId": 7288631399,
+      "name": "Anand Joint Replacement Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.264987,
+      "lng": 77.465651
+    },
+    {
+      "osmId": 7013971836,
+      "name": "Anantshree Multispeciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251261,
+      "lng": 77.459553
+    },
+    {
+      "osmId": 7016647042,
+      "name": "Ankur Maternity And Nursing Home",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.27115,
+      "lng": 77.388721
+    },
+    {
+      "osmId": 4781134061,
+      "name": "Anupam Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.172466,
+      "lng": 77.417097
+    },
+    {
+      "osmId": 7013924260,
+      "name": "Anushree Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.212582,
+      "lng": 77.436141
+    },
+    {
+      "osmId": 7013885339,
+      "name": "Apex Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.26981,
+      "lng": 77.401345
+    },
+    {
+      "osmId": 7288631419,
+      "name": "Apple hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251171,
+      "lng": 77.415094
+    },
+    {
+      "osmId": 7014129665,
+      "name": "Aradhana Maternity And Kidney Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250594,
+      "lng": 77.47172
+    },
+    {
+      "osmId": 7288631379,
+      "name": "Arnav Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252094,
+      "lng": 77.504064
+    },
+    {
+      "osmId": 7015810975,
+      "name": "Arogya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.102331,
+      "lng": 77.513067
+    },
+    {
+      "osmId": 7288793889,
+      "name": "ArogyaNidhi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.348469,
+      "lng": 77.399598
+    },
+    {
+      "osmId": 7288631415,
+      "name": "ASG Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.215425,
+      "lng": 77.438848
+    },
+    {
+      "osmId": 7288502801,
+      "name": "Asha Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.100806,
+      "lng": 77.513539
+    },
+    {
+      "osmId": 4803609898,
+      "name": "Asha Niketan",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.21001,
+      "lng": 77.440881
+    },
+    {
+      "osmId": 7016150778,
+      "name": "Asha Niketan Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.210293,
+      "lng": 77.439672
+    },
+    {
+      "osmId": 7016638593,
+      "name": "Asian Globus Liver And Gastroenterology Centre",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.21475,
+      "lng": 77.426975
+    },
+    {
+      "osmId": 7288502822,
+      "name": "Astha Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.21118,
+      "lng": 77.432444
+    },
+    {
+      "osmId": 7016714429,
+      "name": "Ayush Hospital and Research Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.25277,
+      "lng": 77.431
+    },
+    {
+      "osmId": 7288502766,
+      "name": "B.S.Sacklecha Hospital And Trauma Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.172951,
+      "lng": 77.460498
+    },
+    {
+      "osmId": 7288631423,
+      "name": "Balaji Fracture & General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250344,
+      "lng": 77.471633
+    },
+    {
+      "osmId": 7288631360,
+      "name": "Ballabh ENT Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263332,
+      "lng": 77.399257
+    },
+    {
+      "osmId": 7288502818,
+      "name": "bansal hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.213384,
+      "lng": 77.396377
+    },
+    {
+      "osmId": 7288631364,
+      "name": "Batra Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.233746,
+      "lng": 77.434706
+    },
+    {
+      "osmId": 7288502839,
+      "name": "Bhabha General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.173442,
+      "lng": 77.471741
+    },
+    {
+      "osmId": 7017098529,
+      "name": "Bhambhani Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.269754,
+      "lng": 77.336796
+    },
+    {
+      "osmId": 7013484309,
+      "name": "Bhopal Care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.262783,
+      "lng": 77.393958
+    },
+    {
+      "osmId": 7288502811,
+      "name": "Bhopal City Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.162365,
+      "lng": 77.469316
+    },
+    {
+      "osmId": 4836592537,
+      "name": "Bhopal Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268277,
+      "lng": 77.404835
+    },
+    {
+      "osmId": 4803607717,
+      "name": "Bhopal Fracture Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.212645,
+      "lng": 77.438789
+    },
+    {
+      "osmId": 13919909016,
+      "name": "Bhopal High Tech Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.30329,
+      "lng": 77.400192
+    },
+    {
+      "osmId": 7288631358,
+      "name": "Bhopal Memorial & Gas Rahat Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.26683,
+      "lng": 77.420043
+    },
+    {
+      "osmId": 7015296488,
+      "name": "Bhopal Memorial Hospital and Research Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.300349,
+      "lng": 77.416685
+    },
+    {
+      "osmId": 4781180447,
+      "name": "Bisoniya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.182588,
+      "lng": 77.436318
+    },
+    {
+      "osmId": 7288631425,
+      "name": "Cancer Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.27308,
+      "lng": 77.380577
+    },
+    {
+      "osmId": 7288793847,
+      "name": "Capital Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.302955,
+      "lng": 77.406175
+    },
+    {
+      "osmId": 7288502764,
+      "name": "care and cure hospital mandideep",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.105159,
+      "lng": 77.510665
+    },
+    {
+      "osmId": 7288631365,
+      "name": "Care Infinity Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.273746,
+      "lng": 77.366801
+    },
+    {
+      "osmId": 7288631368,
+      "name": "Career Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.231471,
+      "lng": 77.450426
+    },
+    {
+      "osmId": 7288793860,
+      "name": "Carewell Multispeciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.281349,
+      "lng": 77.376758
+    },
+    {
+      "osmId": 7288793822,
+      "name": "Central Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.281773,
+      "lng": 77.35925
+    },
+    {
+      "osmId": 7288631378,
+      "name": "Central Hospital & Research Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.264604,
+      "lng": 77.394176
+    },
+    {
+      "osmId": 7013648893,
+      "name": "Central Hospital and Research Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263933,
+      "lng": 77.393792
+    },
+    {
+      "osmId": 7288502817,
+      "name": "Central Reserve Police Force - Composite Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.138703,
+      "lng": 77.535462
+    },
+    {
+      "osmId": 7016168278,
+      "name": "Charak Hospital/A Unit Of Mrityunjay Health Care Pvt Ltd,",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251491,
+      "lng": 77.415102
+    },
+    {
+      "osmId": 7288631404,
+      "name": "Chirayu Health & Medicare Pvt. Ltd.",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.258135,
+      "lng": 77.397161
+    },
+    {
+      "osmId": 7014244271,
+      "name": "Chirayu Medical College and Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268806,
+      "lng": 77.30813
+    },
+    {
+      "osmId": 7013804552,
+      "name": "Choudhary Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253663,
+      "lng": 77.428092
+    },
+    {
+      "osmId": 7013804557,
+      "name": "Citi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.230482,
+      "lng": 77.436092
+    },
+    {
+      "osmId": 7107683358,
+      "name": "Civil Dispensary 1100 Quarter",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.208972,
+      "lng": 77.428504
+    },
+    {
+      "osmId": 7096140058,
+      "name": "Civil Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.272112,
+      "lng": 77.340247
+    },
+    {
+      "osmId": 7288631341,
+      "name": "Cmas Koh E Fiza Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.264925,
+      "lng": 77.380524
+    },
+    {
+      "osmId": 7288502779,
+      "name": "Colony Care Multi-Speciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.214902,
+      "lng": 77.433355
+    },
+    {
+      "osmId": 7288631354,
+      "name": "Colony Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.221097,
+      "lng": 77.434557
+    },
+    {
+      "osmId": 7288631371,
+      "name": "Darbari Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.270538,
+      "lng": 77.401517
+    },
+    {
+      "osmId": 7288631416,
+      "name": "Devi Rajeshwari Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251641,
+      "lng": 77.458523
+    },
+    {
+      "osmId": 7013700387,
+      "name": "Devmata Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268424,
+      "lng": 77.473199
+    },
+    {
+      "osmId": 7016102821,
+      "name": "Dewani Hospital And Research Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.210445,
+      "lng": 77.431589
+    },
+    {
+      "osmId": 7288793843,
+      "name": "Divisional Railway Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.280011,
+      "lng": 77.422307
+    },
+    {
+      "osmId": 7288502832,
+      "name": "Divya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.163756,
+      "lng": 77.41431
+    },
+    {
+      "osmId": 13929348801,
+      "name": "Divyanka Children Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.278449,
+      "lng": 77.452528
+    },
+    {
+      "osmId": 7288631383,
+      "name": "Dolphin Children Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261919,
+      "lng": 77.46257
+    },
+    {
+      "osmId": 7288502826,
+      "name": "Dr Kamlesh Talesara",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.199468,
+      "lng": 77.414268
+    },
+    {
+      "osmId": 7288631412,
+      "name": "Dr Rahul Agarwal ENT Clinic",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.219788,
+      "lng": 77.434146
+    },
+    {
+      "osmId": 12595975433,
+      "name": "Dr Rakesh Singh Jagat",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253215,
+      "lng": 77.468487
+    },
+    {
+      "osmId": 414599188,
+      "name": "Dr. Khushilal Sharma Ayurvedic Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.20523,
+      "lng": 77.408181
+    },
+    {
+      "osmId": 7288502776,
+      "name": "Dulaar Children Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.153644,
+      "lng": 77.474917
+    },
+    {
+      "osmId": 7288631381,
+      "name": "ECHS Polyclinic",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.276895,
+      "lng": 77.33363
+    },
+    {
+      "osmId": 360534229,
+      "name": "Employees State Insurance Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250476,
+      "lng": 77.468238
+    },
+    {
+      "osmId": 7288631389,
+      "name": "G.S.M. Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.23374,
+      "lng": 77.395997
+    },
+    {
+      "osmId": 7013590094,
+      "name": "G.S.M.Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.230183,
+      "lng": 77.393752
+    },
+    {
+      "osmId": 7288502845,
+      "name": "Galaxy hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.171374,
+      "lng": 77.422264
+    },
+    {
+      "osmId": 364479903,
+      "name": "Gandhi Medical College and Hamidia Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.259185,
+      "lng": 77.390988
+    },
+    {
+      "osmId": 7288631357,
+      "name": "Gas Rahat Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253862,
+      "lng": 77.431134
+    },
+    {
+      "osmId": 7288502757,
+      "name": "Gastrocare, Liver & Digestive Disease Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.212475,
+      "lng": 77.437564
+    },
+    {
+      "osmId": 7288631363,
+      "name": "Gayatri Hospital Anand Nagar",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250426,
+      "lng": 77.48461
+    },
+    {
+      "osmId": 7288631350,
+      "name": "Gayatri Hospital And Trauma Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.249134,
+      "lng": 77.488308
+    },
+    {
+      "osmId": 7288631395,
+      "name": "Global Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.216619,
+      "lng": 77.424238
+    },
+    {
+      "osmId": 7016104858,
+      "name": "Global Liver and Gastroenterology Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.214052,
+      "lng": 77.429118
+    },
+    {
+      "osmId": 7013804558,
+      "name": "Gour Hospital And Maternity Home",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.254878,
+      "lng": 77.404392
+    },
+    {
+      "osmId": 6562093343,
+      "name": "GOVERMENT HOMEOPATHIC MEDICAL COLLEGE AND HOSPITAL",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.203756,
+      "lng": 77.4091
+    },
+    {
+      "osmId": 7095378495,
+      "name": "Government Hospital Mandideep",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.104239,
+      "lng": 77.522216
+    },
+    {
+      "osmId": 7013885330,
+      "name": "Hafeez Maternity Home and Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.248163,
+      "lng": 77.413765
+    },
+    {
+      "osmId": 7018318348,
+      "name": "Hajela Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.224929,
+      "lng": 77.393428
+    },
+    {
+      "osmId": 6562093342,
+      "name": "HAKIM SYED ZIAUL HASAN GOVERMENT UNANI MEDICAL COLLEGE AND HOSPITAL",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.204525,
+      "lng": 77.409371
+    },
+    {
+      "osmId": 7288631403,
+      "name": "Hardev Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.272502,
+      "lng": 77.344475
+    },
+    {
+      "osmId": 7288631351,
+      "name": "Hayat Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.269766,
+      "lng": 77.407497
+    },
+    {
+      "osmId": 12647698986,
+      "name": "Health Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.187426,
+      "lng": 77.36529
+    },
+    {
+      "osmId": 7016647089,
+      "name": "Hi-Tech Eye Care and Laser Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261611,
+      "lng": 77.393863
+    },
+    {
+      "osmId": 7288631424,
+      "name": "Himalaya Optical Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.232979,
+      "lng": 77.429734
+    },
+    {
+      "osmId": 9889725284,
+      "name": "Hind Spine Clinic",
+      "kind": "clinic",
+      "operator": "Novosalus",
+      "operatorType": "private",
+      "lat": 23.210422,
+      "lng": 77.431548
+    },
+    {
+      "osmId": 7288631362,
+      "name": "Hindustan Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261561,
+      "lng": 77.428758
+    },
+    {
+      "osmId": 7288631372,
+      "name": "Hope s s hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.257513,
+      "lng": 77.478446
+    },
+    {
+      "osmId": 7288631387,
+      "name": "Indira Gandhi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.26104,
+      "lng": 77.401063
+    },
+    {
+      "osmId": 7288631402,
+      "name": "Indira IVF Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.231072,
+      "lng": 77.443582
+    },
+    {
+      "osmId": 360524181,
+      "name": "J P Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.229879,
+      "lng": 77.416832
+    },
+    {
+      "osmId": 7288502759,
+      "name": "J.K Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.179017,
+      "lng": 77.427917
+    },
+    {
+      "osmId": 7288502754,
+      "name": "Jaanki Hospital Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.182475,
+      "lng": 77.438149
+    },
+    {
+      "osmId": 12595975438,
+      "name": "Jai Multispeciality Clinic",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253316,
+      "lng": 77.471932
+    },
+    {
+      "osmId": 7288631396,
+      "name": "Jaimini Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253402,
+      "lng": 77.413919
+    },
+    {
+      "osmId": 7288502783,
+      "name": "Jainmshree Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.212092,
+      "lng": 77.430913
+    },
+    {
+      "osmId": 7288631340,
+      "name": "Jamna Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252763,
+      "lng": 77.486122
+    },
+    {
+      "osmId": 12595799541,
+      "name": "Janak Clinic and Care",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268336,
+      "lng": 77.467599
+    },
+    {
+      "osmId": 7014942436,
+      "name": "Jashdeep Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.23384,
+      "lng": 77.396158
+    },
+    {
+      "osmId": 1153428278,
+      "name": "Jawaharlal Nehru Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.279252,
+      "lng": 77.402901
+    },
+    {
+      "osmId": 7013744455,
+      "name": "Jayshree Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252859,
+      "lng": 77.398806
+    },
+    {
+      "osmId": 7288793874,
+      "name": "Jeevan Shree Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.302911,
+      "lng": 77.408823
+    },
+    {
+      "osmId": 7288793870,
+      "name": "Jeewanshree Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.303004,
+      "lng": 77.408962
+    },
+    {
+      "osmId": 7288631427,
+      "name": "Jindal Maternity Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.230583,
+      "lng": 77.39322
+    },
+    {
+      "osmId": 7288631401,
+      "name": "Jupiter Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.25039,
+      "lng": 77.422628
+    },
+    {
+      "osmId": 7103460542,
+      "name": "KAILASH NATH KATJU",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.233979,
+      "lng": 77.397383
+    },
+    {
+      "osmId": 7288502769,
+      "name": "Kanha Maternity & Child Care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.196031,
+      "lng": 77.434562
+    },
+    {
+      "osmId": 360551281,
+      "name": "Kasturba Hospitals",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.223455,
+      "lng": 77.448171
+    },
+    {
+      "osmId": 4836567801,
+      "name": "Khan Shakir ali khan aspataal, gas rahat, bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261718,
+      "lng": 77.410453
+    },
+    {
+      "osmId": 7016528077,
+      "name": "Kid Kare",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.267672,
+      "lng": 77.389707
+    },
+    {
+      "osmId": 7288631428,
+      "name": "Kiishnani Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.272008,
+      "lng": 77.345281
+    },
+    {
+      "osmId": 7288502813,
+      "name": "Krishna Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.186688,
+      "lng": 77.435336
+    },
+    {
+      "osmId": 7014694821,
+      "name": "Krishna Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252343,
+      "lng": 77.4155
+    },
+    {
+      "osmId": 7013484308,
+      "name": "Kshitij Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.262956,
+      "lng": 77.380383
+    },
+    {
+      "osmId": 7014244270,
+      "name": "L.B.S Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.264946,
+      "lng": 77.393738
+    },
+    {
+      "osmId": 7288502773,
+      "name": "L.G.M. Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.163029,
+      "lng": 77.46877
+    },
+    {
+      "osmId": 4798867777,
+      "name": "Lahoti Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.199852,
+      "lng": 77.429428
+    },
+    {
+      "osmId": 7016451742,
+      "name": "Lakecity Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.232108,
+      "lng": 77.440554
+    },
+    {
+      "osmId": 4798865397,
+      "name": "Life Line Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.198472,
+      "lng": 77.426493
+    },
+    {
+      "osmId": 7288502823,
+      "name": "LN Medical Collage and J.K Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.177274,
+      "lng": 77.428247
+    },
+    {
+      "osmId": 7288631426,
+      "name": "Lord Buddha Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.23866,
+      "lng": 77.485988
+    },
+    {
+      "osmId": 7288631367,
+      "name": "M J Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250024,
+      "lng": 77.488169
+    },
+    {
+      "osmId": 12595799537,
+      "name": "Ma Pitamabara Multispeciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.267424,
+      "lng": 77.466704
+    },
+    {
+      "osmId": 7288631348,
+      "name": "Madhavbaug cardiac clinic",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.276649,
+      "lng": 77.37255
+    },
+    {
+      "osmId": 7288793842,
+      "name": "Mahaveer Institute of Medical Sciences and Research",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.312357,
+      "lng": 77.365381
+    },
+    {
+      "osmId": 7288631344,
+      "name": "Maheshwari Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.277062,
+      "lng": 77.372306
+    },
+    {
+      "osmId": 7013704107,
+      "name": "Malti Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.207001,
+      "lng": 77.434279
+    },
+    {
+      "osmId": 7288502761,
+      "name": "Malti Hospital & Test Tube Baby Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.209923,
+      "lng": 77.431569
+    },
+    {
+      "osmId": 7288502765,
+      "name": "Manahi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.20852,
+      "lng": 77.438402
+    },
+    {
+      "osmId": 2651560704,
+      "name": "Manisha Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.213357,
+      "lng": 77.392167
+    },
+    {
+      "osmId": 414564458,
+      "name": "Manoria Heart and Critical Care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.201576,
+      "lng": 77.41704
+    },
+    {
+      "osmId": 7288631408,
+      "name": "Mansi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.257099,
+      "lng": 77.418607
+    },
+    {
+      "osmId": 7288631429,
+      "name": "Manya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.26768,
+      "lng": 77.394788
+    },
+    {
+      "osmId": 13935317670,
+      "name": "Marvel Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.28008,
+      "lng": 77.448278
+    },
+    {
+      "osmId": 7108262174,
+      "name": "MASTERLAL SINGH HOSPITAL",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.271447,
+      "lng": 77.391697
+    },
+    {
+      "osmId": 7013484307,
+      "name": "Mata Mandir Netra Sewa Kendra",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.224224,
+      "lng": 77.401981
+    },
+    {
+      "osmId": 7288502834,
+      "name": "Matratva Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.187859,
+      "lng": 77.41736
+    },
+    {
+      "osmId": 7288793881,
+      "name": "Max Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.292006,
+      "lng": 77.414757
+    },
+    {
+      "osmId": 7288631349,
+      "name": "Maxcare Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.258056,
+      "lng": 77.395746
+    },
+    {
+      "osmId": 7017098523,
+      "name": "Mayo Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.262211,
+      "lng": 77.389
+    },
+    {
+      "osmId": 7013132568,
+      "name": "Meenakshi Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.213376,
+      "lng": 77.429925
+    },
+    {
+      "osmId": 7288631361,
+      "name": "Mehko Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251139,
+      "lng": 77.41259
+    },
+    {
+      "osmId": 7288631347,
+      "name": "Metro Multispeciality & Fracture Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.238589,
+      "lng": 77.495902
+    },
+    {
+      "osmId": 7017098522,
+      "name": "Miracles Children Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.236944,
+      "lng": 77.43433
+    },
+    {
+      "osmId": 7288502770,
+      "name": "Mishra Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.165835,
+      "lng": 77.415595
+    },
+    {
+      "osmId": 7288631393,
+      "name": "MKM Stone & Urology Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.22073,
+      "lng": 77.430623
+    },
+    {
+      "osmId": 9103869480,
+      "name": "Modi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.275906,
+      "lng": 77.45616
+    },
+    {
+      "osmId": 7288793804,
+      "name": "Mohit Day Care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.280336,
+      "lng": 77.465615
+    },
+    {
+      "osmId": 7288631373,
+      "name": "Mona Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253224,
+      "lng": 77.433678
+    },
+    {
+      "osmId": 7288502772,
+      "name": "Mount Hospital Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.194218,
+      "lng": 77.473807
+    },
+    {
+      "osmId": 7288631359,
+      "name": "MP Hospital Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251417,
+      "lng": 77.459986
+    },
+    {
+      "osmId": 7288631418,
+      "name": "Muskan Children's & General Hospital Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.276812,
+      "lng": 77.40287
+    },
+    {
+      "osmId": 7017489027,
+      "name": "Muskan Maternity and General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.27283,
+      "lng": 77.465034
+    },
+    {
+      "osmId": 7288631382,
+      "name": "Nagpur Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.25137,
+      "lng": 77.503047
+    },
+    {
+      "osmId": 7013950726,
+      "name": "Nahar Nursing Home, Bhopal",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.237344,
+      "lng": 77.401886
+    },
+    {
+      "osmId": 7014942437,
+      "name": "Naman Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.192721,
+      "lng": 77.433726
+    },
+    {
+      "osmId": 7288631346,
+      "name": "Nandan Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250051,
+      "lng": 77.416973
+    },
+    {
+      "osmId": 7288631414,
+      "name": "Narayan Shri Homeopathic Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.264439,
+      "lng": 77.419474
+    },
+    {
+      "osmId": 7013698771,
+      "name": "Narmada Advance Trauma and Critical care Institute",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.217648,
+      "lng": 77.439161
+    },
+    {
+      "osmId": 7016150779,
+      "name": "National Hospital For Heart and Critical Care",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.216975,
+      "lng": 77.436067
+    },
+    {
+      "osmId": 7015238384,
+      "name": "Nav Jeevan Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.194802,
+      "lng": 77.470443
+    },
+    {
+      "osmId": 7288631398,
+      "name": "Navodaya Cancer Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253032,
+      "lng": 77.461701
+    },
+    {
+      "osmId": 7015548062,
+      "name": "Navodaya Hospital And Research Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.230265,
+      "lng": 77.436824
+    },
+    {
+      "osmId": 7288793846,
+      "name": "New Apex Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.277956,
+      "lng": 77.403085
+    },
+    {
+      "osmId": 7016168371,
+      "name": "New Bhopal Hospital and Research Foundation",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.228378,
+      "lng": 77.436439
+    },
+    {
+      "osmId": 7288793808,
+      "name": "New star hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.278182,
+      "lng": 77.40302
+    },
+    {
+      "osmId": 7013865513,
+      "name": "Nilay Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.191101,
+      "lng": 77.450301
+    },
+    {
+      "osmId": 7015262894,
+      "name": "Niramaya Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.211241,
+      "lng": 77.432908
+    },
+    {
+      "osmId": 7015296499,
+      "name": "Noble Multispeciality Hospital",
+      "kind": "hospital",
+      "operator": "Mr. Rajeev Mishra",
+      "operatorType": "private",
+      "lat": 23.1614,
+      "lng": 77.470554
+    },
+    {
+      "osmId": 7015262907,
+      "name": "Ntr Hospital and Research Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.259742,
+      "lng": 77.405653
+    },
+    {
+      "osmId": 7288502792,
+      "name": "Ojas Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.195543,
+      "lng": 77.465794
+    },
+    {
+      "osmId": 7288631400,
+      "name": "OM Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250734,
+      "lng": 77.430654
+    },
+    {
+      "osmId": 7288502767,
+      "name": "Orthocare Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.171,
+      "lng": 77.428144
+    },
+    {
+      "osmId": 7015810938,
+      "name": "Paliwal Hospital Pvt. Ltd.",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.23036,
+      "lng": 77.444052
+    },
+    {
+      "osmId": 7288631345,
+      "name": "Paras Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263215,
+      "lng": 77.39392
+    },
+    {
+      "osmId": 7013865527,
+      "name": "Parul Hospital Pvt Ltd",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.227439,
+      "lng": 77.432089
+    },
+    {
+      "osmId": 7288631376,
+      "name": "Parulkar Hospitals",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.220139,
+      "lng": 77.430376
+    },
+    {
+      "osmId": 7017905353,
+      "name": "Pathak's Clinic and Hi-Tech Diagnostic",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.212281,
+      "lng": 77.44065
+    },
+    {
+      "osmId": 7288793850,
+      "name": "Peoples College Of Paramedical Science & Research Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.301544,
+      "lng": 77.419681
+    },
+    {
+      "osmId": 7013770350,
+      "name": "Peoples General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.240294,
+      "lng": 77.405513
+    },
+    {
+      "osmId": 7015954635,
+      "name": "Peoples Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.298883,
+      "lng": 77.425107
+    },
+    {
+      "osmId": 4781230224,
+      "name": "Physiotherapy & Ayurveda",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.1887,
+      "lng": 77.431956
+    },
+    {
+      "osmId": 7288631388,
+      "name": "Police Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.246524,
+      "lng": 77.411372
+    },
+    {
+      "osmId": 7013166610,
+      "name": "Prakash Eye Care and Laser Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.22888,
+      "lng": 77.435616
+    },
+    {
+      "osmId": 7013919332,
+      "name": "Pranjal Hospital and Child Care Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.254938,
+      "lng": 77.430228
+    },
+    {
+      "osmId": 7288793840,
+      "name": "Promise Children & general Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.29269,
+      "lng": 77.403738
+    },
+    {
+      "osmId": 7288631392,
+      "name": "Protima Mullik Police Lady Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.243587,
+      "lng": 77.410489
+    },
+    {
+      "osmId": 7288631366,
+      "name": "Pulse hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.260415,
+      "lng": 77.405309
+    },
+    {
+      "osmId": 7013698782,
+      "name": "Pushkom Maternity and Nursing Home, Bhopal",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253468,
+      "lng": 77.430904
+    },
+    {
+      "osmId": 7016102833,
+      "name": "Pushpanjali Hsopital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.201413,
+      "lng": 77.434457
+    },
+    {
+      "osmId": 13924036639,
+      "name": "R. R. Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263503,
+      "lng": 77.42001
+    },
+    {
+      "osmId": 7017170463,
+      "name": "R.A Stone and Surgical Care",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.233239,
+      "lng": 77.395226
+    },
+    {
+      "osmId": 7288631377,
+      "name": "R.K. Hospital and Research Centre (A Unit of R.K Healthcare)",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252527,
+      "lng": 77.466163
+    },
+    {
+      "osmId": 7016647059,
+      "name": "Rainbow Children Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.235679,
+      "lng": 77.398313
+    },
+    {
+      "osmId": 13928812567,
+      "name": "Raj Multi Specialty Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.253092,
+      "lng": 77.429185
+    },
+    {
+      "osmId": 7015810948,
+      "name": "Rajdeep Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.272003,
+      "lng": 77.342477
+    },
+    {
+      "osmId": 12595778138,
+      "name": "Rajni Health Care hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268264,
+      "lng": 77.468182
+    },
+    {
+      "osmId": 8137094051,
+      "name": "raka medical",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.218364,
+      "lng": 77.428498
+    },
+    {
+      "osmId": 7288502798,
+      "name": "RBM Advanced Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.209026,
+      "lng": 77.418302
+    },
+    {
+      "osmId": 414182648,
+      "name": "Red Cross Hospital Bhopal",
+      "kind": "hospital",
+      "operator": "Red Cross Society",
+      "operatorType": null,
+      "lat": 23.230701,
+      "lng": 77.419519
+    },
+    {
+      "osmId": 469357342,
+      "name": "Red Cross Hspital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.230433,
+      "lng": 77.419418
+    },
+    {
+      "osmId": 7288502836,
+      "name": "rkdf hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.185204,
+      "lng": 77.450875
+    },
+    {
+      "osmId": 7288502763,
+      "name": "RKDF Medical College Hospital & Research Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.176076,
+      "lng": 77.478925
+    },
+    {
+      "osmId": 12920707885,
+      "name": "Ronak Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.214581,
+      "lng": 77.392207
+    },
+    {
+      "osmId": 7017098524,
+      "name": "Roshan Maternity Child Care And General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252784,
+      "lng": 77.439066
+    },
+    {
+      "osmId": 7288631384,
+      "name": "Rudransh Multispeciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.250681,
+      "lng": 77.502513
+    },
+    {
+      "osmId": 7017489021,
+      "name": "S.V Eye Care and Research Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.26138,
+      "lng": 77.392424
+    },
+    {
+      "osmId": 7016217250,
+      "name": "Saarthi Hospital (Maternity and Urological Centre)",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.202959,
+      "lng": 77.445709
+    },
+    {
+      "osmId": 7288631405,
+      "name": "Sachin Mamta Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.249564,
+      "lng": 77.471653
+    },
+    {
+      "osmId": 14109618001,
+      "name": "SAGE APOLLO Bawadia Kalan, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.177636,
+      "lng": 77.442331
+    },
+    {
+      "osmId": 7288631420,
+      "name": "Sahaj Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261772,
+      "lng": 77.428413
+    },
+    {
+      "osmId": 7015816092,
+      "name": "Sahara Fracture and General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.195698,
+      "lng": 77.448396
+    },
+    {
+      "osmId": 7288631370,
+      "name": "Sakshi co-operative hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.228035,
+      "lng": 77.486434
+    },
+    {
+      "osmId": 7288631394,
+      "name": "Saluja Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268316,
+      "lng": 77.401097
+    },
+    {
+      "osmId": 13087310989,
+      "name": "Sambhavna Clinic",
+      "kind": "clinic",
+      "operator": "Sambhavna Trust",
+      "operatorType": null,
+      "lat": 23.274621,
+      "lng": 77.405584
+    },
+    {
+      "osmId": 7015810949,
+      "name": "Sanjeevani Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.26415,
+      "lng": 77.393786
+    },
+    {
+      "osmId": 7518423119,
+      "name": "Sanjivani Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.363053,
+      "lng": 77.39998
+    },
+    {
+      "osmId": 7016451736,
+      "name": "Sankalp Netralya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.230282,
+      "lng": 77.436486
+    },
+    {
+      "osmId": 7288631339,
+      "name": "Sant Hirdaram Yoga and Nature cure Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.266028,
+      "lng": 77.339174
+    },
+    {
+      "osmId": 13935317700,
+      "name": "Sardar Patel Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.261154,
+      "lng": 77.393821
+    },
+    {
+      "osmId": 7288793872,
+      "name": "Sarvottam Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.277597,
+      "lng": 77.372502
+    },
+    {
+      "osmId": 413600490,
+      "name": "Sewa Sedan Eye Hospital Trust",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.272832,
+      "lng": 77.340107
+    },
+    {
+      "osmId": 7288502828,
+      "name": "Shalya Joint Care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.197854,
+      "lng": 77.43016
+    },
+    {
+      "osmId": 7016172592,
+      "name": "Sharda Hospital and Diagnostic Center",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.221521,
+      "lng": 77.395912
+    },
+    {
+      "osmId": 4798854898,
+      "name": "Shekhar Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.20163,
+      "lng": 77.426383
+    },
+    {
+      "osmId": 7288502848,
+      "name": "Shivalaya Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.158778,
+      "lng": 77.428613
+    },
+    {
+      "osmId": 7016405057,
+      "name": "Shivam Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.23531,
+      "lng": 77.441023
+    },
+    {
+      "osmId": 7288793834,
+      "name": "Shradha Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.295519,
+      "lng": 77.345796
+    },
+    {
+      "osmId": 12595778143,
+      "name": "Shree Balaji Multispecialty Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.266372,
+      "lng": 77.470184
+    },
+    {
+      "osmId": 7288631369,
+      "name": "Shree Shubh Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.249847,
+      "lng": 77.441712
+    },
+    {
+      "osmId": 7288502777,
+      "name": "Shree Vinayak Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.184775,
+      "lng": 77.420187
+    },
+    {
+      "osmId": 7013704094,
+      "name": "Shri Maya Maternity and General Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.194531,
+      "lng": 77.473171
+    },
+    {
+      "osmId": 7288793831,
+      "name": "Shri Sai Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.303048,
+      "lng": 77.41221
+    },
+    {
+      "osmId": 7288502841,
+      "name": "Shri Satya Sai Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.202132,
+      "lng": 77.446307
+    },
+    {
+      "osmId": 7288502810,
+      "name": "Shri Siddhi Vinayak Miracles Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.191201,
+      "lng": 77.432685
+    },
+    {
+      "osmId": 7288631375,
+      "name": "Shubh Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.265507,
+      "lng": 77.47266
+    },
+    {
+      "osmId": 7013804526,
+      "name": "Shubham Hospital Fracture Accident Care",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.262453,
+      "lng": 77.393953
+    },
+    {
+      "osmId": 7013865548,
+      "name": "Shukla Hospital and Maternity Home",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.219862,
+      "lng": 77.39579
+    },
+    {
+      "osmId": 7288502787,
+      "name": "Siddhanta Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.171339,
+      "lng": 77.425342
+    },
+    {
+      "osmId": 7016767826,
+      "name": "Siddharth Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.233081,
+      "lng": 77.395389
+    },
+    {
+      "osmId": 11763334804,
+      "name": "Siddharth Homeopathic Clinic",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.180605,
+      "lng": 77.456848
+    },
+    {
+      "osmId": 7288631343,
+      "name": "Silver Line Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263746,
+      "lng": 77.393839
+    },
+    {
+      "osmId": 8137094030,
+      "name": "SK dubey hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.209573,
+      "lng": 77.435715
+    },
+    {
+      "osmId": 7288502795,
+      "name": "Sks Hospital Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.131535,
+      "lng": 77.408447
+    },
+    {
+      "osmId": 12595778140,
+      "name": "Smile Spectrum : Dental, Hair And Aestheic clinic",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.268218,
+      "lng": 77.468112
+    },
+    {
+      "osmId": 7288793893,
+      "name": "Somnath Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.295896,
+      "lng": 77.345057
+    },
+    {
+      "osmId": 7288793884,
+      "name": "Sparsh Med care Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.282081,
+      "lng": 77.403413
+    },
+    {
+      "osmId": 7288793801,
+      "name": "Srijan General Hospital And Nursing Home",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.281323,
+      "lng": 77.466205
+    },
+    {
+      "osmId": 7288631352,
+      "name": "Srijan Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.255325,
+      "lng": 77.435997
+    },
+    {
+      "osmId": 7518423169,
+      "name": "Sudama Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.366402,
+      "lng": 77.401389
+    },
+    {
+      "osmId": 7017180604,
+      "name": "Suditi Hospital - Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.276668,
+      "lng": 77.36579
+    },
+    {
+      "osmId": 7015971605,
+      "name": "Sujyoti Hospital and Maternity Home",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.191618,
+      "lng": 77.436504
+    },
+    {
+      "osmId": 364479904,
+      "name": "Sultania Zanana Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.256438,
+      "lng": 77.409504
+    },
+    {
+      "osmId": 7288631397,
+      "name": "Sunetra Eye Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.266097,
+      "lng": 77.400791
+    },
+    {
+      "osmId": 7288631391,
+      "name": "Superintendent Office Sultania Zanana Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.255275,
+      "lng": 77.408133
+    },
+    {
+      "osmId": 7288631411,
+      "name": "Suyash Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.269624,
+      "lng": 77.395662
+    },
+    {
+      "osmId": 7016102834,
+      "name": "Suyash Mother and Child Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.208385,
+      "lng": 77.418063
+    },
+    {
+      "osmId": 7017074866,
+      "name": "Swami Vivekanand Regional Spine Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.240533,
+      "lng": 77.430788
+    },
+    {
+      "osmId": 7288502807,
+      "name": "Swasth Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.201299,
+      "lng": 77.446639
+    },
+    {
+      "osmId": 7288631413,
+      "name": "Swastik Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252268,
+      "lng": 77.496581
+    },
+    {
+      "osmId": 7288631386,
+      "name": "T B Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.275053,
+      "lng": 77.378117
+    },
+    {
+      "osmId": 7016243059,
+      "name": "Tanushree Female Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.251657,
+      "lng": 77.416789
+    },
+    {
+      "osmId": 7288502847,
+      "name": "The Glory Skin Clinic",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.199138,
+      "lng": 77.447214
+    },
+    {
+      "osmId": 7288631356,
+      "name": "Thyrocare Centre",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.219515,
+      "lng": 77.482676
+    },
+    {
+      "osmId": 7288631390,
+      "name": "Tripti Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.273679,
+      "lng": 77.370737
+    },
+    {
+      "osmId": 7288502842,
+      "name": "Ubbuntu Heart Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.172209,
+      "lng": 77.459007
+    },
+    {
+      "osmId": 7288631342,
+      "name": "Unani Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252129,
+      "lng": 77.404109
+    },
+    {
+      "osmId": 7288631380,
+      "name": "Unique Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.263565,
+      "lng": 77.393835
+    },
+    {
+      "osmId": 7288502802,
+      "name": "University Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.202278,
+      "lng": 77.45071
+    },
+    {
+      "osmId": 7288502784,
+      "name": "V Care Children Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.172095,
+      "lng": 77.423365
+    },
+    {
+      "osmId": 7288631385,
+      "name": "Vaishno Hospital bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.238076,
+      "lng": 77.496263
+    },
+    {
+      "osmId": 4807059899,
+      "name": "Vardaan Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.252126,
+      "lng": 77.41495
+    },
+    {
+      "osmId": 7016451737,
+      "name": "Vatsalya Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.233941,
+      "lng": 77.44002
+    },
+    {
+      "osmId": 7014129664,
+      "name": "Venus Hospital and Medical Research Centre-Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.299346,
+      "lng": 77.403806
+    },
+    {
+      "osmId": 7288793845,
+      "name": "Vidhata Multi Speciality Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.304155,
+      "lng": 77.436358
+    },
+    {
+      "osmId": 7016787945,
+      "name": "Vijaya Maternity and Nursing Home",
+      "kind": "clinic",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.237743,
+      "lng": 77.437811
+    },
+    {
+      "osmId": 13924036699,
+      "name": "Vishwanaath Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.279317,
+      "lng": 77.470425
+    },
+    {
+      "osmId": 7014266231,
+      "name": "Yashoda Hospital, Bhopal",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.265206,
+      "lng": 77.39365
+    },
+    {
+      "osmId": 7288631355,
+      "name": "Zindagi Hospital",
+      "kind": "hospital",
+      "operator": null,
+      "operatorType": null,
+      "lat": 23.269603,
+      "lng": 77.467351
+    }
+  ]
+}

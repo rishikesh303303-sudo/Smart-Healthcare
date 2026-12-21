@@ -1,0 +1,482 @@
+/* ============================================================
+   Profile page (prefix: pf-)
+   Font, header, clay variables and 3d button comes from discover.css
+   ============================================================ */
+
+.pf-page {
+  padding: 22px 0 80px;
+}
+
+/* ---------- Hero ---------- */
+
+.pf-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 26px 28px;
+  border-radius: 32px;
+  background: linear-gradient(145deg, #f8fcff, #e3f1ff);
+  border: 1px solid #fff;
+  box-shadow: var(--clay-shadow);
+  animation: pfRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pf-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.pf-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  color: var(--navy);
+}
+
+.pf-sub {
+  margin: 6px 0 0;
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.pf-status {
+  padding: 9px 16px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: var(--shadow-small);
+}
+
+.pf-status.is-saved {
+  background: var(--green-bg);
+  color: #087b52;
+}
+
+.pf-status.is-empty {
+  background: #e5f2ff;
+  color: var(--blue-deep);
+}
+
+/* ---------- Layout ---------- */
+
+.pf-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.pf-stack {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.pf-summary {
+  position: sticky;
+  top: 104px;
+}
+
+/* ---------- Cards (clay) ---------- */
+
+.pf-card {
+  padding: 24px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #f8fcff, #e3f1ff);
+  border: 1px solid #fff;
+  box-shadow: var(--clay-shadow);
+  animation: pfRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pf-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.pf-card-head h2 {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--navy);
+}
+
+.pf-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #56afff, #0c70ed);
+  color: #fff;
+  font-size: 17px;
+  box-shadow:
+    0 4px 0 #0756bd,
+    0 8px 14px rgba(28, 103, 201, 0.25),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+/* ---------- Fields ---------- */
+
+.pf-field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.pf-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.pf-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 16px;
+  border: 1px solid #b1d3fa;
+  background: linear-gradient(150deg, #fff, #e7f2ff);
+  box-shadow:
+    inset 3px 3px 6px rgba(117, 167, 220, 0.16),
+    inset -2px -2px 4px rgba(255, 255, 255, 0.9);
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--navy);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pf-input::placeholder {
+  color: #8aa3c4;
+  font-weight: 500;
+}
+
+.pf-input:focus {
+  border-color: var(--blue);
+  box-shadow:
+    0 0 0 3px rgba(22, 119, 255, 0.2),
+    inset 3px 3px 6px rgba(117, 167, 220, 0.16);
+}
+
+.pf-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pf-textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.6;
+}
+
+.pf-hint {
+  margin: -4px 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pf-lock {
+  margin: 12px 0 0;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #e9f4ff;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: inset 2px 2px 5px rgba(118, 166, 215, 0.12);
+}
+
+/* ---------- Age chips (clay, squash on press) ---------- */
+
+.pf-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pf-chip {
+  padding: 11px 18px;
+  border-radius: 18px;
+  background: #e9f4ff;
+  color: var(--navy);
+  font-weight: 800;
+  box-shadow: var(--shadow-small);
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pf-chip:hover {
+  transform: translateY(-2px);
+}
+
+.pf-chip:active {
+  transform: scale(0.92, 0.88);
+}
+
+.pf-chip[aria-pressed='true'] {
+  background: linear-gradient(145deg, #55aaff, #1474ef);
+  color: #fff;
+  box-shadow:
+    3px 4px 7px rgba(25, 105, 214, 0.3),
+    inset 1px 1px 3px rgba(255, 255, 255, 0.56);
+}
+
+/* ---------- Consent row + clay switch ---------- */
+
+.pf-consent-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 18px;
+  border-radius: 22px;
+  background: #e9f4ff;
+  box-shadow: inset 2px 2px 5px rgba(118, 166, 215, 0.12);
+}
+
+.pf-consent-row p {
+  margin: 0;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pf-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 62px;
+  height: 34px;
+  border-radius: 999px;
+  background: #b5c8e2;
+  box-shadow: inset 3px 3px 6px rgba(74, 110, 153, 0.25);
+  transition: background 0.3s ease, transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pf-switch::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #e6f1ff);
+  box-shadow:
+    3px 4px 8px rgba(40, 90, 160, 0.35),
+    -2px -2px 5px rgba(255, 255, 255, 0.95);
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    width 0.2s ease;
+}
+
+.pf-switch[aria-checked='true'] {
+  background: linear-gradient(145deg, #63b6ff, #1377ef);
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 50, 140, 0.3),
+    0 4px 12px rgba(28, 103, 201, 0.35);
+}
+
+.pf-switch[aria-checked='true']::after {
+  transform: translateX(28px);
+}
+
+.pf-switch:active {
+  transform: scale(1.08, 0.9);
+}
+
+.pf-switch:active::after {
+  width: 32px;
+}
+
+.pf-switch[aria-checked='true']:active::after {
+  transform: translateX(22px);
+}
+
+.pf-switch-label {
+  margin: 10px 4px 0;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+/* ---------- Alerts ---------- */
+
+.pf-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: var(--shadow-small);
+}
+
+.pf-alert.is-error {
+  background: #fde7e7;
+  color: #b42323;
+}
+
+.pf-alert.is-ok {
+  background: var(--green-bg);
+  color: #087b52;
+}
+
+.pf-retry {
+  padding: 8px 14px;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #b42323;
+  font-weight: 800;
+  box-shadow: var(--shadow-small);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pf-retry:active {
+  transform: scale(0.92, 0.88);
+}
+
+/* ---------- Save button (discover ka button-3d) ---------- */
+
+.pf-save {
+  width: 100%;
+  padding: 15px 18px;
+  font-size: 16px;
+  border-radius: 22px;
+}
+
+.pf-save:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---------- Summary ---------- */
+
+.pf-muted {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.pf-dl {
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.pf-dl > div {
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: #e9f4ff;
+  box-shadow: inset 2px 2px 5px rgba(118, 166, 215, 0.12), var(--shadow-small);
+}
+
+.pf-dl dt {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pf-dl dd {
+  margin: 4px 0 0;
+  font-weight: 800;
+  color: var(--navy);
+  word-break: break-word;
+}
+
+/* ---------- Footer ---------- */
+
+.pf-footer {
+  margin-top: 22px;
+  padding: 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- Animations ---------- */
+
+@keyframes pfRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-hero,
+  .pf-card {
+    animation: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 960px) {
+  .pf-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pf-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .pf-title {
+    font-size: 24px;
+  }
+
+  .pf-hero {
+    padding: 20px;
+    border-radius: 26px;
+  }
+
+  .pf-card {
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .pf-chip {
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  .pf-consent-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

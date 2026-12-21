@@ -4,8 +4,6 @@ export const STORAGE_KEY = 'healthcare-compare';
 
 /* ---------------- Facts (synthetic demo values) ---------------- */
 
-// OSM mein emergency, ambulance ya beds ki jaankari nahi hoti.
-// Ye values type aur services ke basis par demo ke liye banayi gayi hain.
 export function getFacts(hospital: Hospital) {
   const isFacility = hospital.type !== 'Clinic';
 
@@ -35,7 +33,6 @@ export function getDoctors(hospital: Hospital): Doctor[] {
 
 /* ---------------- Cost breakdown (synthetic split) ---------------- */
 
-// Kul cost ko synthetic hisson mein baanta gaya hai. Total hamesha hospital.cost ke barabar rehta hai.
 export function getCostBreakdown(hospital: Hospital) {
   const total = hospital.cost;
   const consultation = Math.round(total * 0.08);

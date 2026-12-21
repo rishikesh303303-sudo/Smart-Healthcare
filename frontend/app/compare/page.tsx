@@ -15,7 +15,7 @@ type CareDetails = {
   opdFee: number;
 };
 
-// Prototype ke liye demo data (synthetic). Asli hospital ki jaankari nahi hai.
+
 const demoDetails: Record<number, CareDetails> = {
   1: { emergency: true, ambulance: true, beds: 960, opdFee: 10 },
   2: { emergency: true, ambulance: true, beds: 850, opdFee: 20 },
@@ -158,7 +158,7 @@ function Header({
 
   return (
     <header className="topbar" id="topbar">
-      <Link className="brand" href="/discover" aria-label="HealthCare+ home">
+      <Link className="brand" href="/hospitaldiscovery" aria-label="HealthCare+ home">
         <span className="brand-mark" aria-hidden="true">
           <span className="brand-cross" />
           <span className="brand-heart">♥</span>
@@ -247,11 +247,11 @@ function Frame({
           </div>
 
           <div className="location-actions">
-            <Link className="location-pill raised-control" href="/discover">
+            <Link className="location-pill raised-control" href="/hospitaldiscovery">
               <span className="location-crosshair">←</span>
               {t.backToDiscover}
             </Link>
-            <Link className="button-3d" href="/discover">
+            <Link className="button-3d" href="/hospitaldiscovery">
               {t.findMore}
             </Link>
           </div>
@@ -480,7 +480,7 @@ export default function ComparePage() {
       <section className="cmp-empty raised-surface">
         <h2>{t.emptyTitle}</h2>
         <p>{t.emptyText}</p>
-        <Link className="button-3d" href="/discover">
+        <Link className="button-3d" href="/hospitaldiscovery">
           {t.findMore}
         </Link>
       </section>
