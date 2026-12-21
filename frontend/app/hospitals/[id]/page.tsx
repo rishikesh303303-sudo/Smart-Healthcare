@@ -1,6 +1,11 @@
 import { notFound } from 'next/navigation';
-import { allHospitals } from '../../hospitaldiscovery/data';
+import type { Hospital } from '../../hospitaldiscovery/data';
 import HospitalDetail from './HospitalDetail';
+
+
+export const instant = false;
+
+const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL ?? 'http://127.0.0.1:8001/api/v1';
 
 export default async function HospitalPage({
   params,
@@ -8,9 +13,15 @@ export default async function HospitalPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const hospital = allHospitals.find((item) => item.id === Number(id));
+  const numericId = Number(id);
 
-  if (!hospital) notFound();
+  if (!Number.isInteger(numericId) || numericId < 1) notFound();
 
+  const res = await fetch(`${API_BASE}/hospitals/${numericId}`, { cache: 'no-store' });
+
+  if (res.status === 404) notFound();
+  if (!res.ok) throw new Error(`Hospital load failed: ${res.status}`);
+
+  const hospital = (await res.json()) as Hospital;
   return <HospitalDetail hospital={hospital} />;
 }
